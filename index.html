@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artiflex Móveis Planejados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Artiflex Móveis Planejados</h1>
+    <p>Soluções sob medida para realizar seu projeto</p>
+    <a href="#orcamento" class="btn">Solicitar Orçamento</a>
+  </div>
+</header>
+
+<section class="sobre">
+  <h2>Quem Somos</h2>
+  <p>
+    Atuamos há mais de 10 anos no mercado de móveis planejados,
+    oferecendo soluções inteligentes, design exclusivo e acabamento profissional.
+  </p>
+</section>
+
+<section id="orcamento" class="orcamento">
+  <h2>Solicite seu Orçamento</h2>
+
+  <form id="formOrcamento">
+    <div class="grupo">
+      <label>Nome completo</label>
+      <input type="text" name="nome" required>
+    </div>
+
+    <div class="grupo">
+      <label>Telefone / WhatsApp</label>
+      <input type="tel" name="telefone" required>
+    </div>
+
+    <div class="grupo">
+      <label>E-mail</label>
+      <input type="email" name="email">
+    </div>
+
+    <div class="grupo">
+      <label>Endereço do local</label>
+      <input type="text" name="endereco" required>
+    </div>
+
+    <div class="grupo">
+      <label>Medidas do ambiente (L x A x P)</label>
+      <textarea name="medidas" placeholder="Ex: Parede principal 3,20m x 2,60m" required></textarea>
+    </div>
+
+    <div class="grupo">
+      <label>Descreva seu projeto</label>
+      <textarea name="descricao" placeholder="Tipo de ambiente, preferências, materiais, etc." required></textarea>
+    </div>
+
+    <div class="grupo">
+      <label>Envie fotos ou vídeos do local</label>
+      <input type="file" name="fotos" multiple accept="image/*,video/*">
+    </div>
+
+    <button type="submit" class="btn">Enviar Solicitação</button>
+  </form>
+</section>
+
+<footer>
+  <p>© Artiflex Marcenaria – Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
